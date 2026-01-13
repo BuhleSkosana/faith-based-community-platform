@@ -1,2 +1,2 @@
 # faith-based-community-platform
-In order to continue to work on the skills I have gained through university, I have put together this project to create a faith-based community platform that will be personalised and very easy to use. 
+In order to continue to work on the skills I have gained through university, I have put together this project to create a faith-based community platform that will be personalised and very easy to use. In this project, I will coordinate the procedures, I will program the code for this application to run as well as finalised requirements and analysis to ensure that it aligns with what the target market requires. 
